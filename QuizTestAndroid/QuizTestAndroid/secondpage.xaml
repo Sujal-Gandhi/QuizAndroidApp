@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="QuizTestAndroid.secondpage"
+             Title="secondpage">
+    <VerticalStackLayout>
+        <Image 
+            Source="gameoverscreen.png"
+            WidthRequest="150"
+            HeightRequest="150"
+            HorizontalOptions="Center" />
+
+        <Label 
+            Text="You won!"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+
+        <Label 
+            Text="Your Final Score is: 0" 
+            x:Name="scoreLabel" 
+            FontSize="18" 
+            HorizontalOptions="Center"/>
+
+        <Button x:Name="btnGoMain"
+            BackgroundColor="Violet"
+            Text="Go To Main Page"
+            Clicked="GoMain"/>
+    </VerticalStackLayout>
+</ContentPage>

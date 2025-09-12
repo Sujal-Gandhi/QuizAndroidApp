@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Om\\Web Server 2\\QuizTestAndroid\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{696EE6BF-C557-4866-9121-FB6D963AD44B}|QuizTestAndroid\\QuizTestAndroid.csproj|c:\\users\\om\\web server 2\\quiztestandroid\\quiztestandroid\\firstpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{696EE6BF-C557-4866-9121-FB6D963AD44B}|QuizTestAndroid\\QuizTestAndroid.csproj|solutionrelative:quiztestandroid\\firstpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696EE6BF-C557-4866-9121-FB6D963AD44B}|QuizTestAndroid\\QuizTestAndroid.csproj|c:\\users\\om\\web server 2\\quiztestandroid\\quiztestandroid\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{696EE6BF-C557-4866-9121-FB6D963AD44B}|QuizTestAndroid\\QuizTestAndroid.csproj|solutionrelative:quiztestandroid\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696EE6BF-C557-4866-9121-FB6D963AD44B}|QuizTestAndroid\\QuizTestAndroid.csproj|c:\\users\\om\\web server 2\\quiztestandroid\\quiztestandroid\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{696EE6BF-C557-4866-9121-FB6D963AD44B}|QuizTestAndroid\\QuizTestAndroid.csproj|solutionrelative:quiztestandroid\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696EE6BF-C557-4866-9121-FB6D963AD44B}|QuizTestAndroid\\QuizTestAndroid.csproj|c:\\users\\om\\web server 2\\quiztestandroid\\quiztestandroid\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{696EE6BF-C557-4866-9121-FB6D963AD44B}|QuizTestAndroid\\QuizTestAndroid.csproj|solutionrelative:quiztestandroid\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{696EE6BF-C557-4866-9121-FB6D963AD44B}|QuizTestAndroid\\QuizTestAndroid.csproj|c:\\users\\om\\web server 2\\quiztestandroid\\quiztestandroid\\firstpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{696EE6BF-C557-4866-9121-FB6D963AD44B}|QuizTestAndroid\\QuizTestAndroid.csproj|solutionrelative:quiztestandroid\\firstpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Om\\.nuget\\packages\\microsoft.maui.resizetizer\\9.0.82\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f5cd1b51-c771-5648-966f-646d419b1e7c}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Om\\Web Server 2\\QuizTestAndroid\\QuizTestAndroid\\AppShell.xaml",
+              "RelativeDocumentMoniker": "QuizTestAndroid\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Om\\Web Server 2\\QuizTestAndroid\\QuizTestAndroid\\AppShell.xaml",
+              "RelativeToolTip": "QuizTestAndroid\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-11T20:17:22.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Om\\Web Server 2\\QuizTestAndroid\\QuizTestAndroid\\App.xaml",
+              "RelativeDocumentMoniker": "QuizTestAndroid\\App.xaml",
+              "ToolTip": "C:\\Users\\Om\\Web Server 2\\QuizTestAndroid\\QuizTestAndroid\\App.xaml",
+              "RelativeToolTip": "QuizTestAndroid\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-11T20:17:20.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Om\\Web Server 2\\QuizTestAndroid\\QuizTestAndroid\\MainPage.xaml",
+              "RelativeDocumentMoniker": "QuizTestAndroid\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Om\\Web Server 2\\QuizTestAndroid\\QuizTestAndroid\\MainPage.xaml",
+              "RelativeToolTip": "QuizTestAndroid\\MainPage.xaml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-11T20:15:28.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Microsoft.Maui.Resizetizer.After.targets",
+              "DocumentMoniker": "C:\\Users\\Om\\.nuget\\packages\\microsoft.maui.resizetizer\\9.0.82\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "RelativeDocumentMoniker": "..\\..\\.nuget\\packages\\microsoft.maui.resizetizer\\9.0.82\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "ToolTip": "C:\\Users\\Om\\.nuget\\packages\\microsoft.maui.resizetizer\\9.0.82\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "RelativeToolTip": "..\\..\\.nuget\\packages\\microsoft.maui.resizetizer\\9.0.82\\buildTransitive\\Microsoft.Maui.Resizetizer.After.targets",
+              "ViewState": "AgIAAGACAAAAAAAAAAAqwHECAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-09-11T20:13:49.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "firstpage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Om\\Web Server 2\\QuizTestAndroid\\QuizTestAndroid\\firstpage.xaml.cs",
+              "RelativeDocumentMoniker": "QuizTestAndroid\\firstpage.xaml.cs",
+              "ToolTip": "C:\\Users\\Om\\Web Server 2\\QuizTestAndroid\\QuizTestAndroid\\firstpage.xaml.cs*",
+              "RelativeToolTip": "QuizTestAndroid\\firstpage.xaml.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T20:12:39.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "firstpage.xaml",
+              "DocumentMoniker": "C:\\Users\\Om\\Web Server 2\\QuizTestAndroid\\QuizTestAndroid\\firstpage.xaml",
+              "RelativeDocumentMoniker": "QuizTestAndroid\\firstpage.xaml",
+              "ToolTip": "C:\\Users\\Om\\Web Server 2\\QuizTestAndroid\\QuizTestAndroid\\firstpage.xaml*",
+              "RelativeToolTip": "QuizTestAndroid\\firstpage.xaml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-11T20:12:33.725Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
